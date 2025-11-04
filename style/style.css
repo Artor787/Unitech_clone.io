@@ -1,0 +1,54 @@
+body{
+    background-color: rgb(0, 15, 185);
+    background-image: url('../resurces/background.jpg');
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;    
+
+}
+.logo img{
+    border-radius: 50%;
+}
+.logo figcaption{
+    align-items: center;
+    font-size:x-large;
+    color: white;
+font-family: Arial Black,Arial Bold,Gadget,sans-serif; }
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.links div{
+    display: flex;
+    
+/* justify-content: center; */
+    align-items: center;
+    width: 40%;
+    background-color: rgb(44, 44, 254);
+    border: 2px;
+    border-style: solid;
+    border-radius: 8px;
+    border-color:color-mix(in hsl, hsl(200 50 80), coral);
+    padding: 20px;
+    margin: 4px;
+    font-family: Arial Black,Arial Bold,Gadget,sans-serif; 
+
+    
+}
+.links div img{
+    width: 32px;
+    margin-right: 10px;
+}
